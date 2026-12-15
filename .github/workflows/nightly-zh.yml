@@ -1,8 +1,6 @@
 name: OptiScaler Nightly 汉化
 
 on:
-  schedule:
-    - cron: '0 5 * * *'
   workflow_dispatch:
     inputs:
       upstream_ref:
