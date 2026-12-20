@@ -11,6 +11,14 @@ KINDS = ("menu", "ini", "bat")
 
 EXTRA_SOURCES = ("OptiScaler/dllmain.cpp",)
 
+# Files outside OptiScaler/menu that only carry menu status/reason text (translated, but not audited
+# for coverage so log-only strings there are not counted as UI text).
+EXTRA_APPLY_SOURCES = (
+    "OptiScaler/framegen/overlap/FGOverlapCore_Dx12.cpp",
+    "OptiScaler/framegen/overlap/FGOverlapFlipMeterHost_Dx12.cpp",
+    "OptiScaler/framegen/overlap/FGOverlapStreamlineHost_Dx12.cpp",
+)
+
 INI_OVERRIDES = {"LoadAsiPlugins": "true"}
 
 GLYPH_RANGES = (

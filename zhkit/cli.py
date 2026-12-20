@@ -79,7 +79,7 @@ def cmd_apply(args) -> int:
 
     if "menu" in parts:
         catalog = Catalog.load("menu")
-        extra = targets.extra_source_files(root)
+        extra = targets.extra_source_files(root) + targets.extra_apply_files(root)
         _rows, _seen, writable = targets.scan(menu_dir, args.headers, extra)
         total, touched, guarded = targets.apply_menu(menu_dir, catalog, args.headers,
                                                      not args.comments, args.dry_run, extra)
@@ -151,7 +151,8 @@ def cmd_check(args) -> int:
     elif not has_cjk(decode_strict(common.read_bytes(), common)):
         problems.append(f"{common.name} 里没有中文")
 
-    for path in source_files(menu_dir, True) + targets.extra_source_files(root):
+    for path in (source_files(menu_dir, True) + targets.extra_source_files(root)
+                 + targets.extra_apply_files(root)):
         raw = path.read_bytes()
         text = decode_strict(raw, path)
         if not has_cjk(text):

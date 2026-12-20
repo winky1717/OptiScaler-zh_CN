@@ -4,7 +4,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import EXTRA_SOURCES
+from . import EXTRA_APPLY_SOURCES, EXTRA_SOURCES
 from .catalog import (ID_ARG_CALL, classify, decode_strict, has_cjk, read_text, source_files,
                       write_text)
 from .lexer import Scanner, rewrite
@@ -67,6 +67,12 @@ def extra_source_files(root: Path | None) -> list:
     if root is None:
         return []
     return [root / rel for rel in EXTRA_SOURCES if (root / rel).is_file()]
+
+
+def extra_apply_files(root: Path | None) -> list:
+    if root is None:
+        return []
+    return [root / rel for rel in EXTRA_APPLY_SOURCES if (root / rel).is_file()]
 
 
 def scan(menu_dir: Path, headers: bool = False, extra: list | None = None) -> tuple:
