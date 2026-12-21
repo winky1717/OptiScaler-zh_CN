@@ -265,6 +265,7 @@
   "Create .reg file##flipmeter": "生成 .reg 文件##flipmeter",
   "Create D3D12 device for Luma before loading Reshade": "加载 Reshade 前为 Luma 创建 D3D12 设备",
   "Create SL on the 2nd device": "在第 2 个设备上创建 SL（Streamline）",
+  "Create the game's swapchain through Streamline": "通过 Streamline 创建游戏的交换链",
   "Crisp D10 p50": "锐利 D10 p50",
   "Crisp D10 p50\n": "锐利 D10 p50\n",
   "Crisp D10 p50 (fp16 packed)": "锐利 D10 p50（fp16 打包）",
