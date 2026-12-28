@@ -1458,6 +1458,8 @@
   "Theme and Color": "主题与颜色",
   "Thickness and darkness of the shadow, thickness of the outline": "阴影的粗细与深浅，以及描边粗细",
   "Things this close to the camera, like your hands and weapon,\n": "像手和武器这样离相机很近的物体，\n",
+  "This device can't run %s, missing: %s": "此设备无法运行 %s，缺少：%s",
+  "This device can't run %s, missing: %s\nFalling back to FSR 2.2": "此设备无法运行 %s，缺少：%s\n将回退到 FSR 2.2",
   "This is where the fun begins...": "乐趣从此开始……",
   "This isn't the resolution you're looking for": "这不是你要找的分辨率",
   "This might help filtering of wrong HUDless resources": "有助于过滤掉错误的无 HUD 资源",
