@@ -604,7 +604,7 @@
   "Tuning Set B": "调优组 B",
   "Tuning set A": "调优组 A",
   "Unreal Engine games are usually around 0.1, Cyberpunk around 0.02": "虚幻引擎游戏通常在 0.1 左右，《赛博朋克》在 0.02 左右",
-  "Unreal Engine is usually around 1000": "虚幻引擎通常在 1000 左右",
+  "Unreal Engine is usually around 1, or 1000 when only its DLSSG is replaced": "虚幻引擎通常约为 1；若只替换了它的 DLSSG，则约为 1000",
   "Updates the DirectX 12 Agility SDK to the version of D3D12_OptiScaler\\D3D12Core.dll (1.615 or newer)": "把 DirectX 12 Agility SDK 升级到 D3D12_OptiScaler\\D3D12Core.dll 的版本（1.615 或更高）",
   "Use HDR10": "使用 HDR10",
   "Use High Quality Font for Menu": "为菜单启用高质量字体",
