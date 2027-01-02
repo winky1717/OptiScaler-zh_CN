@@ -19,6 +19,8 @@ EXTRA_APPLY_SOURCES = (
     "OptiScaler/framegen/overlap/FGOverlapStreamlineHost_Dx12.cpp",
     "OptiScaler/framegen/ffx/FSRFG_Vk.cpp",
     "OptiScaler/upscalers/FeatureProvider_Vk.cpp",
+    "OptiScaler/hooks/Streamline_Hooks.cpp",
+    "OptiScaler/optill/OptiLL.cpp",
 )
 
 INI_OVERRIDES = {"LoadAsiPlugins": "true"}
